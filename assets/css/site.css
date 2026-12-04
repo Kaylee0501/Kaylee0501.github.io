@@ -3,7 +3,7 @@
   color-scheme: light;
   --text: #19242e;
   --muted: #4b5864;
-  --blue: #087aa8;
+  --blue: #006fc9;
   --line: #dfe5e8;
   --paper: #fff;
   --wash: #f5f8fa;
@@ -100,7 +100,7 @@ section.selected { margin-top: 15px; }
 .personal-copy { max-width: 700px; }
 .personal-copy p + p { margin-top: 14px; }
 .opportunity { padding: 10px 0; color: var(--text); font-size: .95rem; }
-.opportunity-headline { color: var(--blue); font-weight: 600; }
+.opportunity-headline { color: #0065d5; font-weight: 600; }
 @media print {
   .site-header, .skip-link { display: none; }
   .container { width: 100%; }
