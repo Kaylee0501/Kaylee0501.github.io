@@ -1,5 +1,4 @@
-# 研究经历按显示顺序排列。导师没有主页时，url 填空字符串。
-# 详细示例见 content/README.md。
+# Research experience in display order. Use an empty URL when a mentor has no website.
 
 - organization: Microsoft Research
   role: Research Intern

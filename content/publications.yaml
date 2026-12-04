@@ -1,5 +1,4 @@
-# 所有论文只在这里维护一次。用 site.yaml 中的 selected_publications 选择首页论文。
-# 详细示例见 content/README.md。
+# All publications. Select homepage entries in site.yaml.
 
 - id: agent-search
   title: Reward-Guided Tree Search for Efficient Agent Test-Time Scaling

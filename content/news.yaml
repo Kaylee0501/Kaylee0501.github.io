@@ -1,4 +1,4 @@
-# 最新的消息放最前；保持每条简短。
+# Keep the newest news item first.
 - date: '2026-09'
   label: Sep 2026
   text_html: <a href="https://arxiv.org/abs/2603.00296">SWAP</a> and <a href="https://arxiv.org/abs/2602.12533">AMPS</a>

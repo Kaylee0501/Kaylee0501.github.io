@@ -1,4 +1,4 @@
-# 个人简介与联系方式；opportunity.enabled 控制是否显示求职提示。
+# Bio and contact details. Set opportunity.enabled to show or hide the job search note.
 name: Xintong Li
 nickname: Kaylee
 university: University of California San Diego
