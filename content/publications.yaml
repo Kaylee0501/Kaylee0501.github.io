@@ -1,0 +1,295 @@
+# 所有论文只在这里维护一次。用 site.yaml 中的 selected_publications 选择首页论文。
+# 详细示例见 content/README.md。
+
+- id: agent-search
+  title: Reward-Guided Tree Search for Efficient Agent Test-Time Scaling
+  year: 2026
+  venue: Manuscript in preparation
+  badge: ''
+  authors: >-
+    Xintong Li, Ainaz Hajimoradlou, Michael Xu, Apoorva Krishnamurthy, Jack W. Stokes, Jianfeng Gao,
+    Jingbo Shang, Xiaodong Liu
+  links: []
+  summary: >-
+    Uses learned process rewards to allocate test-time computation across long-horizon agent trajectories,
+    branching from promising states and reusing shared prefixes.
+- id: patr
+  title: Process Reward Informed Tree Rollout for Effective Multi-Turn RL
+  year: 2026
+  venue: arXiv
+  badge: ''
+  authors: >-
+    Xintong Li, Sha Li, Yuwei Zhang, Changlong Yu, Rongmei Lin, Hongye Jin, Shuyi Guan, Xin Liu, Linwei
+    Li, Qingyu Yin, Jingbo Shang
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2607.15610
+  image: assets/images/publications/process.png
+  image_alt: Process-reward-informed branching and tree rollouts for multi-turn reinforcement learning
+  summary: >-
+    PATR adaptively allocates rollout budget using process rewards: it expands promising paths,
+    continues viable ones, and stops weak ones early, improving SWE-Bench performance by up to 5 points
+    over GRPO.
+- id: mass-dpo
+  title: 'MASS-DPO: Multi-negative Active Sample Selection for Direct Policy Optimization'
+  year: 2026
+  venue: arXiv
+  badge: ''
+  authors: >-
+    Rohan Surana, Xintong Li, Sheldon Yu, Yiran Jenny Shen, Chuhan Wang, Tong Yu,
+    Prithviraj Ammanabrolu, Jingbo Shang, Julian McAuley, Junda Wu
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2605.10784
+- id: skill-r1
+  title: 'Skill-R1: Agent Skill Evolution via Reinforcement Learning'
+  year: 2026
+  venue: arXiv
+  badge: ''
+  authors: >-
+    Yash Vishe, Rohan Surana, Xunyi Jiang, Zihan Huang, Xintong Li, Nikki Lijing Kuang,
+    Tong Yu, Ryan A. Rossi, Jingbo Shang, Julian McAuley, Junda Wu
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2605.09359
+- id: swap
+  title: Stepwise Penalization for Length-Efficient Chain-of-Thought Reasoning
+  year: 2026
+  venue: NeurIPS
+  badge: ''
+  authors: >-
+    Xintong Li, Sha Li, Rongmei Lin, Hongye Jin, Linwei Li, Hejie Cui, Sarah Zhang, Chia-Yuan Chang, Kewei
+    Cheng, Yuwei Zhang, Qingyu Yin, Jingbo Shang, Bing Yin
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2603.00296
+    - label: Code
+      url: https://github.com/Kaylee0501/SwAP
+  image: assets/images/publications/stepwise.png
+  image_alt: Stepwise penalization for shorter and more accurate chain-of-thought reasoning
+  summary: >-
+    SWAP combines a step-level process advantage with an outcome advantage in GRPO, targeting low-value
+    reasoning steps to cut average length by 56.3% while improving accuracy.
+- id: amps
+  title: 'AMPS: Adaptive Modality Preference Steering via Functional Entropy'
+  year: 2026
+  venue: NeurIPS
+  badge: ''
+  authors: Zihan Huang, Xintong Li, Rohan Surana, Tong Yu, Rui Wang, Julian McAuley, Jingbo Shang, Junda
+    Wu
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2602.12533
+- id: olivia
+  title: 'OLIVIA: Online Learning via Inference-time Action Adaptation for Decision Making in LLM ReAct Agents'
+  year: 2026
+  venue: EMNLP
+  badge: ''
+  authors: >-
+    Sheldon Yu, Junda Wu, Xintong Li, Nikki Lijing Kuang, Sizhe Zhou, Tong Yu, Jiawei Han, Jingbo Shang,
+    Julian McAuley
+  links:
+    - label: Paper
+      url: https://aclanthology.org/2026.emnlp-main.764/
+- id: ws-grpo
+  title: 'WS-GRPO: Weakly-Supervised Group-Relative Policy Optimization for Rollout-Efficient Reasoning'
+  year: 2026
+  venue: ICML
+  badge: ''
+  authors: >-
+    Gagan Mundada, Zihan Huang, Rohan Surana, Sheldon Yu, Jennifer Yuntong Zhang, Xintong Li, Tong Yu,
+    Lina Yao, Jingbo Shang, Julian McAuley, Junda Wu
+  links:
+    - label: Paper
+      url: https://proceedings.mlr.press/v306/mundada26a.html
+- id: scenealign
+  title: 'SceneAlign: Aligning Multimodal Reasoning to Scene Graphs in Complex Visual Scenes'
+  year: 2026
+  venue: ACL
+  badge: ''
+  authors: >-
+    Chuhan Wang*, Xintong Li*, Jennifer Yuntong Zhang, Junda Wu, Chengkai Huang, Lina Yao, Julian McAuley,
+    Jingbo Shang
+  links:
+    - label: Paper
+      url: https://aclanthology.org/2026.acl-long.779/
+- id: misp-dpo
+  title: 'MISP-DPO: Importance Sampling for Multi-Negative Multimodal Direct Preference Optimization'
+  year: 2026
+  venue: ICLR
+  badge: ''
+  authors: Xintong Li*, Chuhan Wang*, Junda Wu, Rohan Surana, Tong Yu, Julian McAuley, Jingbo Shang
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2509.25717
+  image: assets/images/publications/misp-dpo.png
+  image_alt: 'MISP-DPO framework: selecting diverse negative images for multimodal preference optimization'
+  summary: >-
+    Uses importance sampling to learn from multiple diverse negative images, improving multimodal preference
+    alignment.
+- id: ctrls
+  title: 'CTRLS: Chain-of-Thought Reasoning via Latent State Transition'
+  year: 2026
+  venue: AISTATS
+  badge: ''
+  authors: >-
+    Junda Wu*, Yuxin Xiong*, Xintong Li, Sheldon Yu, Zhengmian Hu, Tong Yu, Rui Wang, Xiang Chen, Jingbo
+    Shang, Julian McAuley
+  links:
+    - label: Paper
+      url: https://proceedings.mlr.press/v300/wu26a.html
+- id: toward
+  title: >-
+    Toward Multi-Session Personalized Conversation: A Large-Scale Dataset and Hierarchical Tree Framework
+    for Implicit Reasoning
+  year: 2025
+  venue: EMNLP
+  badge: Oral
+  authors: Xintong Li, Jalend Bantupalli, Ria Dharmani, Yuwei Zhang, Jingbo Shang
+  links:
+    - label: Paper
+      url: https://aclanthology.org/2025.emnlp-main.580/
+    - label: Code
+      url: https://github.com/Kaylee0501/ImplexConv
+    - label: Dataset
+      url: https://huggingface.co/datasets/Kaylee0501/ImplexConv-opposed
+  image: assets/images/publications/toward.png
+  image_alt: TaciTree organizes conversation history into a hierarchy for retrieving implicit personal
+    context
+  summary: >-
+    Introduces a multi-session dataset and hierarchical retrieval framework for implicit reasoning over
+    long-term conversations.
+- id: commit
+  title: 'CoMMIT: Coordinated Multimodal Instruction Tuning'
+  year: 2025
+  venue: EMNLP
+  badge: ''
+  authors: >-
+    Xintong Li*, Junda Wu*, Tong Yu, Rui Wang, Yu Wang, Xiang Chen, Jiuxiang Gu, Lina Yao, Julian McAuley,
+    Jingbo Shang
+  links:
+    - label: Paper
+      url: https://aclanthology.org/2025.emnlp-main.582/
+  image: assets/images/publications/commit.png
+  image_alt: CoMMIT coordinates updates to the language model and modality encoder during instruction
+    tuning
+  summary: >-
+    Coordinates updates to the language model and modality encoder for more effective multimodal instruction
+    tuning.
+- id: modality-gradient
+  title: Mitigating Visual Knowledge Forgetting in MLLM Instruction-tuning via Modality-decoupled Gradient
+    Descent
+  year: 2025
+  venue: EMNLP Findings
+  badge: ''
+  authors: >-
+    Junda Wu, Yuxin Xiong, Xintong Li, Yu Xia, Yu Wang, Tong Yu, Sungchul Kim, Ryan A. Rossi, Lina Yao,
+    Jingbo Shang, Julian McAuley
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2502.11740
+- id: state-aware
+  title: 'Explainable Chain-of-Thought Reasoning: An Empirical Analysis on State-Aware Reasoning Dynamics'
+  year: 2025
+  venue: EMNLP Findings
+  badge: ''
+  authors: >-
+    Sheldon Yu*, Yuxin Xiong*, Junda Wu, Xintong Li, Tong Yu, Xiang Chen, Ritwik Sinha, Jingbo Shang,
+    Julian McAuley
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2509.00190
+- id: personalized-alignment
+  title: A Survey on Personalized and Pluralistic Preference Alignment in Large Language Models
+  year: 2025
+  venue: COLM
+  badge: ''
+  authors: >-
+    Zhouhang Xie, Junda Wu, Yiran Shen, Yu Xia, Xintong Li, Aaron Chang, Ryan Rossi, Sachin Kumar, Bodhisattwa
+    Prasad Majumder, Jingbo Shang, Prithviraj Ammanabrolu, Julian McAuley
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2504.07070
+- id: active-learning
+  title: 'From Selection to Generation: A Survey of LLM-based Active Learning'
+  year: 2025
+  venue: ACL
+  badge: ''
+  authors: >-
+    Yu Xia, Subhojyoti Mukherjee, Zhouhang Xie, Junda Wu, Xintong Li, Ryan Aponte, Hanjia Lyu, Joe Barrow,
+    Hongjie Chen, Franck Dernoncourt, Branislav Kveton, Tong Yu, Ruiyi Zhang, Jiuxiang Gu, Nesreen K.
+    Ahmed, Yu Wang, Xiang Chen, Hanieh Deilamsalehy, Sungchul Kim, Zhengmian Hu, Yue Zhao, Nedim Lipka,
+    Seunghyun Yoon, Ting-Hao Kenneth Huang, Zichao Wang, Puneet Mathur, Soumyabrata Pal, Koyel Mukherjee,
+    Zhehao Zhang, Namyong Park, Thien Huu Nguyen, Jiebo Luo, Ryan A. Rossi, Julian McAuley
+  links:
+    - label: Paper
+      url: https://aclanthology.org/2025.acl-long.708/
+- id: gui-agents
+  title: 'GUI Agents: A Survey'
+  year: 2025
+  venue: ACL Findings
+  badge: ''
+  authors: >-
+    Dang Nguyen, Jian Chen, Yu Wang, Gang Wu, Namyong Park, Zhengmian Hu, Hanjia Lyu, Junda Wu, Ryan Aponte,
+    Yu Xia, Xintong Li, Jing Shi, Hongjie Chen, Viet Dac Lai, Zhouhang Xie, Sungchul Kim, Ruiyi Zhang,
+    Tong Yu, Mehrab Tanjim, Nesreen K. Ahmed, Puneet Mathur, Seunghyun Yoon, Lina Yao, Branislav Kveton,
+    Jihyung Kil, Thien Huu Nguyen, Trung Bui, Tianyi Zhou, Ryan A. Rossi, Franck Dernoncourt
+  links:
+    - label: Paper
+      url: https://aclanthology.org/2025.findings-acl.1158/
+- id: ocean
+  title: 'OCEAN: Offline Chain-of-thought Evaluation and Alignment in Large Language Models'
+  year: 2025
+  venue: ICLR
+  badge: ''
+  authors: >-
+    Junda Wu*, Xintong Li*, Ruoyu Wang, Yu Xia, Yuxin Xiong, Jianing Wang, Tong Yu, Xiang Chen, Branislav
+    Kveton, Lina Yao, Jingbo Shang, Julian McAuley
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2410.23703
+- id: visual-prompting
+  title: 'Visual Prompting in Multimodal Large Language Models: A Survey'
+  year: 2024
+  venue: arXiv
+  badge: ''
+  authors: >-
+    Junda Wu, Zhehao Zhang, Yu Xia, Xintong Li, Zhaoyang Xia, Aaron Chang, Tong Yu, Sungchul Kim, Ryan
+    A Rossi, Ruiyi Zhang, Subrata Mitra, Dimitris N Metaxas, Lina Yao, Jingbo Shang, Julian McAuley
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2409.15310
+- id: x-mlclass
+  title: Open-world Multi-label Text Classification with Extremely Weak Supervision
+  year: 2024
+  venue: EMNLP
+  badge: ''
+  authors: Xintong Li, Jinya Jiang, Jayanth Srinivasa, Gaowen Liu, Jingbo Shang
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2407.05609
+    - label: Code
+      url: https://github.com/Kaylee0501/X-MLClass
+- id: geometry-aware
+  title: Geometry-Aware Adaptation for Pretrained Models
+  year: 2023
+  venue: NeurIPS
+  badge: ''
+  authors: Nicholas Roberts, Xintong Li, Dyah Adila, Sonia Cromp, Tzu-Heng Huang, Jitian Zhao, Frederic
+    Sala
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2307.12226
+- id: autows
+  title: 'AutoWS-Bench-101: Benchmarking Automated Weak Supervision with 100 Labels'
+  year: 2022
+  venue: NeurIPS
+  badge: ''
+  authors: >-
+    Nicholas Roberts*, Xintong Li*, Tzu-Heng Huang, Dyah Adila, Spencer Schoenberg, Cheng-Yu Liu, Lauren
+    Pick, Haotian Ma, Aws Albarghouthi, Frederic Sala
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2208.14362
+    - label: Code
+      url: https://github.com/Sala-Group/AutoWS-Bench-101

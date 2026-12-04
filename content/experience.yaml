@@ -1,0 +1,32 @@
+# 研究经历按显示顺序排列。导师没有主页时，url 填空字符串。
+# 详细示例见 content/README.md。
+
+- organization: Microsoft Research
+  role: Research Intern
+  dates: Jun–Sep 2026
+  description: >-
+    Studied inference-time search for long-horizon agents and trained a model to score intermediate steps
+    and final outcomes.
+  mentors:
+    - name: Xiaodong Liu
+      url: https://xiaodongagi.github.io/
+- organization: Amazon Rufus
+  role: Applied Scientist Intern
+  dates: 2025–2026
+  description: >-
+    Developed stepwise penalties for efficient reasoning and reward-guided tree rollouts for training
+    coding agents.
+  mentors:
+    - name: Sha Li
+      url: https://zoeyli.com/
+    - name: Hongye Jin
+      url: https://mooler0410.github.io/puguJin/
+    - name: Rongmei Lin
+      url: https://rmlin.github.io/
+- organization: Amazon Alexa AI
+  role: Applied Scientist Intern
+  dates: Jun–Sep 2024
+  description: Built a benchmark and a memory-based retrieval method for reasoning across multiple conversations.
+  mentors:
+    - name: Chunhui Bao
+      url: ''

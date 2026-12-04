@@ -1,0 +1,5 @@
+<section class="section awards" aria-labelledby="honors-service-title">
+  <h2 id="honors-service-title">Honors and academic service</h2>
+  {% for award in honors %}<p>{{ award.name }} ({{ award.dates }})</p>{% endfor %}
+  <p>{{ service.description }}</p>
+</section>

@@ -1,0 +1,9 @@
+{% from 'components/publication.html' import featured with context %}
+<section class="section selected" id="selected-publications" aria-labelledby="publications-title">
+  <div class="section-heading">
+    <h2 id="publications-title">Selected publications</h2>
+    <a href="{{ url('publications.html') }}">All publications</a>
+  </div>
+  {% for paper in selected %}{{ featured(paper) }}{% endfor %}
+  <p class="contribution-note">* Equal contribution</p>
+</section>

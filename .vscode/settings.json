@@ -1,0 +1,5 @@
+{
+  "files.exclude": { "**/__pycache__": true },
+  "search.exclude": { "_site": true },
+  "files.associations": { "*.yaml": "yaml" }
+}

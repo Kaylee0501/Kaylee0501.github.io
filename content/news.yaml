@@ -1,0 +1,20 @@
+# 最新的消息放最前；保持每条简短。
+- date: '2026-09'
+  label: Sep 2026
+  text_html: <a href="https://arxiv.org/abs/2603.00296">SWAP</a> and <a href="https://arxiv.org/abs/2602.12533">AMPS</a>
+    were accepted to NeurIPS 2026.
+- date: 2026-07
+  label: Jul 2026
+  text_html: Released <a href="https://arxiv.org/abs/2607.15610">PATR</a> on process-guided tree rollouts
+    for multi-turn RL.
+- date: 2026-06
+  label: Jun 2026
+  text_html: Joined Microsoft Research and advanced to Ph.D. candidacy at UC San Diego.
+- date: 2026-04
+  label: Apr 2026
+  text_html: <a href="https://arxiv.org/abs/2509.25717">MISP-DPO</a> was accepted to ICLR 2026.
+- date: 2025-09
+  label: Sep 2025
+  text_html: Four papers were accepted to EMNLP 2025.
+    <a href="https://aclanthology.org/2025.emnlp-main.580/">Toward Multi-Session Personalized Conversation</a>
+    was selected for an oral presentation.

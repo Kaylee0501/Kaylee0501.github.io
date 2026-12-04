@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block content %}
+  {% include 'sections/intro.html' %}
+  {% for section in site.home_sections %}
+    {% include 'sections/' ~ section ~ '.html' %}
+  {% endfor %}
+{% endblock %}

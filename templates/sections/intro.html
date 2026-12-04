@@ -1,0 +1,12 @@
+<header class="intro" aria-labelledby="about-heading">
+  <h2 id="about-heading">About me</h2>
+  {% for paragraph in profile.bio_html %}<p class="bio">{{ paragraph | safe }}</p>{% endfor %}
+  <h2 class="research-heading">Research interests</h2>
+  <p class="bio">{{ profile.research_interests }}</p>
+  <p class="bio">{{ profile.contact_html | safe }}</p>
+</header>
+{% if profile.opportunity.enabled %}
+<aside class="opportunity" aria-label="Research opportunities">
+  <span class="opportunity-headline">{{ profile.opportunity.headline }}</span> {{ profile.opportunity.description }}
+</aside>
+{% endif %}

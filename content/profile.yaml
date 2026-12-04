@@ -1,0 +1,45 @@
+# 个人简介与联系方式；opportunity.enabled 控制是否显示求职提示。
+name: Xintong Li
+nickname: Kaylee
+university: University of California San Diego
+affiliation: Ph.D. Candidate in Computer Science
+short_affiliation: UC San Diego
+location: San Diego, California
+email: xil240@ucsd.edu
+portrait: assets/images/portrait.jpg
+cv: assets/documents/CV_Xintong_Li.pdf
+bio_html:
+- Hi, I’m <strong>Kaylee</strong>. I am a final-year Ph.D. student in Computer Science at
+  <a href="https://ucsd.edu/">University of California, San Diego</a>. I am fortunate to be advised by
+  <a href="https://shangjingbo1226.github.io/">Prof. Jingbo Shang</a>. Previously, I received my B.S.
+  in Computer Science and Data Science at the
+  <a href="https://www.cs.wisc.edu/">University of Wisconsin–Madison</a>, where I worked with
+  <a href="https://pages.cs.wisc.edu/~fredsala/">Prof. Fred Sala</a> and
+  <a href="https://www.jelena-diakonikolas.com/">Prof. Jelena Diakonikolas</a>.
+research_interests: >-
+  My research focuses on efficient machine learning, particularly reasoning, reinforcement learning,
+  and multimodal learning. I develop efficient training and inference methods to strengthen the
+  reasoning capabilities of language and multimodal models. Recently, I have focused on reinforcement
+  learning and reward modeling for long-horizon agents, using reward signals to guide reasoning and
+  allocate computation adaptively during training and at test time.
+contact_html: Please get in touch if you would like to discuss research or potential collaborations!
+links:
+- label: Email
+  url: mailto:xil240@ucsd.edu
+  icon: mail
+- label: Google Scholar
+  url: https://scholar.google.com/citations?user=Sw5mq4cAAAAJ&hl=en
+  icon: scholar
+- label: GitHub
+  url: https://github.com/Kaylee0501
+  icon: github
+- label: X (Twitter)
+  url: https://x.com/XintongLi0501
+  icon: x
+- label: LinkedIn
+  url: https://www.linkedin.com/in/xintong-li-970ab31b5
+  icon: linkedin
+opportunity:
+  enabled: true
+  headline: I am seeking Research Scientist positions starting in 2027.
+  description: Please feel free to reach out if you are hiring or interested in my work.

@@ -1,0 +1,17 @@
+{% from 'components/icons.html' import icon %}
+<aside class="profile-sidebar" aria-label="About {{ profile.name }}">
+  <img class="portrait" src="{{ url(profile.portrait) }}" alt="{{ profile.name }} ({{ profile.nickname }})" width="206" height="219" fetchpriority="high">
+  <div class="profile-details">
+    <div class="heading">
+      {% set name_tag = 'h1' if page == 'home' else 'h2' %}
+      <{{ name_tag }} class="profile-name">{{ profile.name }} <span>({{ profile.nickname }})</span></{{ name_tag }}>
+      <p class="affiliation">{{ profile.affiliation }}</p>
+      <p class="university">{{ profile.short_affiliation }}</p>
+    </div>
+    <nav class="links" aria-label="Professional profiles">
+      {% for link in profile.links %}
+      <a href="{{ link.url }}"{% if link.icon == 'mail' %} class="email-link"{% endif %}>{{ icon(link.icon | default('link')) }}<span>{{ profile.email if link.icon == 'mail' else link.label }}</span></a>
+      {% endfor %}
+    </nav>
+  </div>
+</aside>

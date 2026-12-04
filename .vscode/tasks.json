@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Website: Build",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "python" },
+      "args": ["${workspaceFolder}/scripts/manage.py", "build"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Website: Preview",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "python" },
+      "args": ["${workspaceFolder}/scripts/manage.py", "preview"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Website: Stop Preview",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "python" },
+      "args": ["${workspaceFolder}/scripts/manage.py", "stop"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Website: Check",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "python" },
+      "args": ["${workspaceFolder}/scripts/manage.py", "check"],
+      "problemMatcher": []
+    }
+  ]
+}

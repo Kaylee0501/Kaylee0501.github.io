@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% from 'components/publication.html' import title, authors, venue, links with context %}
+{% block content %}
+<h1>Publications</h1>
+<p class="page-note">* Equal contribution · <a href="{{ scholar_url }}">Google Scholar</a></p>
+{% for year, papers in publication_years.items() %}
+<section class="year" aria-labelledby="year-{{ year }}">
+  <h2 id="year-{{ year }}">{{ year }}</h2>
+  <ul class="pub-list">
+    {% for paper in papers %}
+    <li id="{{ paper.id }}">
+      {{ title(paper) }}
+      {{ authors(paper) }}
+      {{ venue(paper) }}
+      {{ links(paper) }}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+{% endblock %}

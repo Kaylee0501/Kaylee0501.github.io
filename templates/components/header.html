@@ -1,0 +1,10 @@
+<header class="site-header">
+  <div class="site-nav container">
+    <a class="brand" href="{{ url('index.html') }}">{{ profile.name }}</a>
+    <nav aria-label="Main navigation">
+      {% for item in site.navigation %}
+      <a href="{{ url(profile.cv if item.page == 'cv' else item.url) }}"{% if item.page == page %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>

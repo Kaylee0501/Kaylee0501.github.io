@@ -1,0 +1,7 @@
+# 每个奖项独立一条，按希望展示的顺序排列。
+# 详细示例见 content/README.md。
+
+- name: UC San Diego Jacobs School of Engineering Fellowship
+  dates: 2023–2024
+- name: Wisconsin Emerging Research Stars
+  dates: "2022"

@@ -1,0 +1,18 @@
+<section class="section experience" id="experience" aria-labelledby="experience-title">
+  <div class="section-heading"><h2 id="experience-title">Research experience</h2></div>
+  <ul class="jobs">
+    {% for job in experience %}
+    <li>
+      <div><h3>{{ job.organization }}</h3><span class="job-role">{{ job.role }} · <span class="job-dates">{{ job.dates }}</span></span></div>
+      <div class="job-copy">
+        <p>{{ job.description }}</p>
+        {% if job.mentors %}
+        <p class="mentors"><span>{{ 'Mentor' if job.mentors | length == 1 else 'Mentors' }}:</span>
+          {% for mentor in job.mentors %}{% if mentor.url %}<a href="{{ mentor.url }}">{{ mentor.name }}</a>{% else %}{{ mentor.name }}{% endif %}{{ ', ' if not loop.last else '' }}{% endfor %}
+        </p>
+        {% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

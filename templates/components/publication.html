@@ -1,0 +1,32 @@
+{% macro title(paper) -%}
+<h3>{% if paper.paper_url %}<a href="{{ paper.paper_url }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h3>
+{%- endmacro %}
+
+{% macro authors(paper) -%}
+<p class="authors">{{ paper.authors | author_names }}</p>
+{%- endmacro %}
+
+{% macro venue(paper) -%}
+<p class="meta"><em>{{ paper.venue }} {{ paper.year }}{% if paper.badge %} <span class="venue-badge">({{ paper.badge }})</span>{% endif %}</em></p>
+{%- endmacro %}
+
+{% macro links(paper) -%}
+{% if paper.links %}<div class="pub-links">{% for link in paper.links %}<a href="{{ link.url }}">[{{ link.label }}]</a>{% endfor %}</div>{% endif %}
+{%- endmacro %}
+
+{% macro featured(paper) -%}
+<article class="publication{% if not paper.image %} publication--text-only{% endif %}" id="{{ paper.id }}">
+  {% if paper.image %}
+  <a class="thumbnail" href="{{ url(paper.image) }}" aria-label="Enlarge figure: {{ paper.title }}">
+    <img src="{{ url(paper.image) }}" alt="{{ paper.image_alt }}" width="444" height="284" loading="lazy">
+  </a>
+  {% endif %}
+  <div class="work-copy">
+    {{ title(paper) }}
+    {{ authors(paper) }}
+    {{ venue(paper) }}
+    <p class="summary">{{ paper.summary }}</p>
+    {{ links(paper) }}
+  </div>
+</article>
+{%- endmacro %}

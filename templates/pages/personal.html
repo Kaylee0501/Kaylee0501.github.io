@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>{{ personal.title }}</h1>
+<div class="personal-copy">
+  {% for paragraph in personal.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+  <p><a href="mailto:{{ profile.email }}">Say hello ↗</a></p>
+</div>
+{% endblock %}

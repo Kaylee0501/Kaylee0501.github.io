@@ -1,0 +1,33 @@
+# 首页总配置：精选顺序、News 数量和栏目顺序都在这里。
+# 详细示例见 content/README.md。
+
+title: Xintong Li (Kaylee) | UC San Diego
+url: https://kaylee0501.github.io/
+description: >-
+  Xintong Li (Kaylee), Computer Science Ph.D. candidate at UC San Diego. Research in reinforcement learning,
+  efficient reasoning, and multimodal AI.
+news_limit: 5
+selected_publications:
+  - patr
+  - swap
+  - misp-dpo
+  - toward
+  - commit
+home_sections:
+  - news
+  - publications
+  - experience
+  - honors-service
+navigation:
+  - label: Home
+    page: home
+    url: index.html
+  - label: Publications
+    page: publications
+    url: publications.html
+  - label: CV
+    page: cv
+    url: assets/documents/CV_Xintong_Li.pdf
+  - label: Personal
+    page: personal
+    url: personal.html
